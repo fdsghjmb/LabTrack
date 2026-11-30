@@ -1,0 +1,590 @@
+{
+  "users": [
+    {
+      "id": "23a39902-7aee-49cb-949f-ec82aa9ecad2",
+      "name": "Олена",
+      "email": "user1795991910760437699@uzhnu.edu.ua",
+      "passwordHash": "b2522a669d93715107187a45faf013d2:18032c925a5175979607d7e227af22fab00748cb5a9a47c5ec63006683241c4201342f10d311e4d6b1c0cb5b8b236ee164dde4763aea0c2d97a55e9d4423422c"
+    },
+    {
+      "id": "c9b4af8a-d44d-46c7-94f7-b39c48d6009e",
+      "name": "Іван",
+      "email": "user1795991913458504935@uzhnu.edu.ua",
+      "passwordHash": "fff7e8d1f560e3682e1386b1e41e9890:6b8db6726f3da751f21f15fa8c17fcbddc76628939009481631372baea5d9767688f93bcdb862ecf6263d59129797f064bbc43deb01320e9eb1dc4997f243564"
+    },
+    {
+      "id": "0156c04e-1968-498f-91bf-1230758abd42",
+      "name": "Іван",
+      "email": "user1795991916160533870@uzhnu.edu.ua",
+      "passwordHash": "4ee25714aad0c7f141d82434ea1d0098:9a3203e96ccf7d17719173973ff08928aae1939f9d1f64082b894b230e0ec97b8f2cee4dee9f57bd55e0fc1d8aacf98e7f226acf100e9306ca42d549454681ca"
+    },
+    {
+      "id": "f9d42029-688d-442a-94a7-82ff0ae72cfb",
+      "name": "Іван",
+      "email": "user1795991918615214781@uzhnu.edu.ua",
+      "passwordHash": "514ba7a404b90446d558e9145dde5306:c256a6d9915a531d5b8c42d9bec4e950d163e150759a85d68500d6057b811dbd6c74805c0a98ceba0fb3ea87d5f7147c6f23572a6f993fc88adae6ff0cd15b9c"
+    },
+    {
+      "id": "5cf7d1ec-b1bc-4f59-96d1-d840fe13d011",
+      "name": "Олена",
+      "email": "user1795991921078859597@uzhnu.edu.ua",
+      "passwordHash": "1b32ca31c392b9c3d9c38a1abaf1c876:a17b05d44562424081d016c42bfc58399530a27d62399b6d4cb3fa2fa64e75e71c74ffa4a09d063168dcc6e5c62a20e7f765f388b8d2509c72c5ce995c7b5ff1"
+    },
+    {
+      "id": "da0f46c5-0dc0-485f-9088-0bf052b44dfc",
+      "name": "Іван",
+      "email": "user1795991922665886178@uzhnu.edu.ua",
+      "passwordHash": "110678e582a7c884cc5692f976793e22:a3b3a4d85e82c31403d3ab51f7b947b97e76b625aaeb4fa8c4efb4b1f2e4c7100de8a57675eac2d88c3875ff0af4ae1aa26b38acbf425891ed7eb1b62c17af65"
+    },
+    {
+      "id": "3ad53309-035f-4ddf-bb0b-4ca2937f4f8c",
+      "name": "Іван",
+      "email": "user1795991925963519692@uzhnu.edu.ua",
+      "passwordHash": "c40c7f89e1419fd914c811fb093e9c4c:88b17ebd95ed42d0faa5d29f38aa08750d2dfc0b7edaf4cc50b40007272b222187bb286fe4bd38f1d2610e7bbf086d2eb2990071c06c7fc76cbf4b8b3dc0cb4c"
+    },
+    {
+      "id": "0d3172ce-cb38-45f5-8a9b-6c51b80ea61f",
+      "name": "Іван",
+      "email": "user1795991926546223195@uzhnu.edu.ua",
+      "passwordHash": "908cfb127da8f2822c770e87257f1c8e:364367ccc06cc2d669778f11ca5bdd6ebaf7c3a544ec81e332afdbb15ebad9668ddee51530fb359c7356aafe851a7038cf1f6036a575c9c6e27fb49094168486"
+    },
+    {
+      "id": "732325d5-887f-4a87-b290-26b686de5936",
+      "name": "Іван",
+      "email": "user1795991926895149712@uzhnu.edu.ua",
+      "passwordHash": "63efa6b6cc86903c9ca12474473454b4:e08a7874676a28c0b6405f622c7ba93a7087bfdc54a31ade697040a12f3a45cd698d57e1f3b92bdab6055272d9d5ac7a9a4533d2392f0b3c829e8b7aaf86e592"
+    },
+    {
+      "id": "b3c25f51-e434-449b-bf7f-6879f77cdc58",
+      "name": "Іван",
+      "email": "user1795991927383853538@uzhnu.edu.ua",
+      "passwordHash": "4a7b324526a0f7e83c49364fddde0579:e383d2954dde341878692b6083071d1f6cf5098ba42aa0575500a8063da90bc002546fcb36acac6ea031ca86e87fec26f2ead64cedbb9fd71aa59a8c79636c48"
+    },
+    {
+      "id": "c7b11abc-feee-4406-b2c6-3e71dfdd6dd7",
+      "name": "Іван",
+      "email": "user1795991928244452410@uzhnu.edu.ua",
+      "passwordHash": "3b21eb02d08940292a848cb2efe05dc2:7f6bc5235f8030d594d328669ed0b0eaf072dd8ec7d090dbbc2c5124ea50a35fc66dbc358eb594c23a6aeed20e5fbefacedcc6577f4fd63897964944f01d6a89"
+    },
+    {
+      "id": "25eca2cb-3b12-4031-89ce-480c938d3961",
+      "name": "Іван",
+      "email": "user1795991928542869730@uzhnu.edu.ua",
+      "passwordHash": "5dd0529af7244e4d4bd23e95e5e3b717:c0161bd60cf3e093b040ea7af19fd895aea5bc9079c8a7f51068a74c4cbbb9e765413f1e74ff462abbc9ff23342fe6c974f7e9ae66a1efff2977a0b92f12f2bf"
+    },
+    {
+      "id": "28d26288-0fb8-4f1d-9f30-cf6791a5c727",
+      "name": "Перший",
+      "email": "user1795991930552989093@uzhnu.edu.ua",
+      "passwordHash": "30685891d2019252a76cfe9550f4e03f:6c628a770e3af1a2112c5372964d5e72935a736d9b31e777b378b032aa95402ae088c8519ecaab2e49e7d278a948c5cbacce0a7a7b82b91ec0820698787e467e"
+    },
+    {
+      "id": "200900d3-1932-4f80-a8e1-9b29d80f6600",
+      "name": "Другий",
+      "email": "user1795991930622673705@uzhnu.edu.ua",
+      "passwordHash": "1d5e919905c8520942a2a1a9c7e0b677:18644869b9925977498243b7f4d68f0ab07356599330a53bf2abcb9e084c876cb496836b9ac27098321200b16f8c424dcf3bff83e789eccee7ac7c8b1b569273"
+    },
+    {
+      "id": "fd05e707-cd61-4ff0-9ab5-183699c2f5ef",
+      "name": "Власник",
+      "email": "user1795991931138979712@uzhnu.edu.ua",
+      "passwordHash": "6789a01a7b8c03554a40a31f128c935b:3c1638914c161cfdce102cf37efd0d26f8c30894a7bea67f8d8619d7d644ee88524ff4a65448f3f9ded6d73f0a405d471f1832da32eca054a9fdd35a22fe0240"
+    },
+    {
+      "id": "398a1fc0-7d43-4335-99a1-3504bcb023f5",
+      "name": "Чужий",
+      "email": "user1795991931202825331@uzhnu.edu.ua",
+      "passwordHash": "abd92490f04ff867a3ee5b11587d61aa:4cc667e378c1d5879d2929b96d349479f6bf82e473cd3fbdd7e3b03678bcdcc074ac7835d7405136b24eb5662425a34655a8b60df1f92c236d5353a619e23849"
+    },
+    {
+      "id": "f0e94576-05a3-4e61-a7e6-59d93f3bad80",
+      "name": "Іван",
+      "email": "user1795991931290705534@uzhnu.edu.ua",
+      "passwordHash": "2bc01c44c9b78460a212fa84d2334b4d:fc032fe1dc5cbf4e4946ab8645b4c3508e22742f3eb56299acd1b061c0367a4735bd89ebc4d4e1811abef78b816a257d100fb14bad74d4e9ddf46beecc1b295b"
+    },
+    {
+      "id": "f37374c1-1cb5-4967-8092-5b5f8a485712",
+      "name": "Іван",
+      "email": "user1795991935429832398@uzhnu.edu.ua",
+      "passwordHash": "b7b5ea4496c050b5ce8629c1ac79e992:0254d7acc0c73d6ce655dc56a6784de71c08c3ff1cd8564ae44394657f78a18247c0c7a2b070743aa2c87a6bed9f0cc165951e3c50189e6e10eea31952bf6936"
+    },
+    {
+      "id": "ca79bc38-1f97-48a9-be09-68fe80df0d7b",
+      "name": "Іван",
+      "email": "user1795991938425502144@uzhnu.edu.ua",
+      "passwordHash": "f0de635e7aed373caa07ffd8a7b0e587:4e800630faeacbadbfd85a457408b12acf2b4ab47d6d96be8e762516617fbc0fbb9e895518249a3ba62fe0941c068515e40fe054e8b4923510d468ff6acd02a9"
+    },
+    {
+      "id": "51c60076-b55e-4bf7-8bd8-4e8aa640a0c3",
+      "name": "Іван",
+      "email": "user1795991940763523721@uzhnu.edu.ua",
+      "passwordHash": "69b53babc75efeb5d06fc2cfbb406e1b:f069f14f9095e1fc32ba56645f245eb6de8e08849921a32c52e4b94e921a0bd68c543a03a47fe6498a5a8aaf6d246a16253c26588b13719131c4cef7324fccaf"
+    },
+    {
+      "id": "dc23783a-4e46-47ed-aefb-a7c84ffcc8a7",
+      "name": "Іван",
+      "email": "user1795991943472911821@uzhnu.edu.ua",
+      "passwordHash": "06b61fdde0d0166e7a12d0943b6d5d84:36bb9522e6e8a2f7adda2118d30ec8506642e00caa9ebae3b40112d9769203a84f6d2cb7c70318fd924e5b07501cd2e5ca0bb135339606bdb582d5c751e0e50b"
+    },
+    {
+      "id": "31c28e42-ac24-4d57-b998-ec845dc98466",
+      "name": "Іван",
+      "email": "user179599194617734462@uzhnu.edu.ua",
+      "passwordHash": "b2bf940050282852b47c9d0732f562cc:46d233436a9764895d9b8da22a9e30daa6546a4211c6dd86dfe18002c107581abecaf79d10954f1f5ab2c7f1e7f1654dd6adfd7d62817b6124f28150866260a5"
+    },
+    {
+      "id": "41eb8ff1-9f9b-4a83-bd76-c4eb0e1a012d",
+      "name": "Іван",
+      "email": "user1795991949462686198@uzhnu.edu.ua",
+      "passwordHash": "efad94ccccf5814c63f550bc29e6ffdc:4eb8a19267cdf2f61599af7a1bef188bbf46d27d40a73511f3c7d4c4f4b04aa393a494a1d16695231cc9c1d02cf1cb6a92e4c12d1eb34b70d9c752c65a4419f8"
+    },
+    {
+      "id": "90fa60ef-2d59-47d1-9b8b-c610d93aea38",
+      "name": "Іван",
+      "email": "user1795991951204158418@uzhnu.edu.ua",
+      "passwordHash": "afc161693700419f511bbd4555dc6a01:b4e5e435870634b0b5274fb6016344c75a7954f16045a9ded2bdb8f5eb4d985bc60715e86599725b0fa8c72d98276b569d89b1cca1b3760773155af035c10e41"
+    },
+    {
+      "id": "389b8837-28cd-4171-bb5d-69a72da856ff",
+      "name": "Олена",
+      "email": "user17959919555621235@uzhnu.edu.ua",
+      "passwordHash": "5275b42c3b9f18371992a7fe2a476104:6599562f67786804c1b486e446aa8316c1c9fddfe918463bbdb132c20af3e6e2b320eba04ab4fdab2a134b1624429065f5b7f1df5968e607705efda20055659a"
+    },
+    {
+      "id": "ea77c0fa-72a1-4a5e-94a9-e9351ab614ce",
+      "name": "Олена",
+      "email": "user1795991956086510805@uzhnu.edu.ua",
+      "passwordHash": "af8b99c978dff8737de4fd01b920e37c:012b195b0c6b9135c2f94e115be75a26b382b189dc50e7a0d2f83e6a1b87dcb5f60101821c7ce46313534dc4fb2f1571ae838567b27c082e7cfafe796398a335"
+    },
+    {
+      "id": "b595f37f-64f5-4442-be99-8afe7e05fa2c",
+      "name": "Олена",
+      "email": "user1795991956480803649@uzhnu.edu.ua",
+      "passwordHash": "5fdbc4bceb48383c4f8b7368c936f6eb:efb9ed059de1bf6a43b5fe4017f3969828bb9188870ca3ab490454d6e8be49b816cb112a51f071eeae80764c1e24956daeb36b80c1bba20a0c5798f851393e2f"
+    },
+    {
+      "id": "6eaed697-245a-4986-8eff-e2c673082f06",
+      "name": "Олена",
+      "email": "user1795991956832136039@uzhnu.edu.ua",
+      "passwordHash": "7e2214877383cadbff3886e2c0d6c3d5:139ac12a0b8f9575d4a53ac1207d679e6a4419cb2a997c7045be73ea39665d63950025998f1f431cac5fee58baf8c3b030240124a585b846e201fd2919ded3de"
+    },
+    {
+      "id": "e2ea91b3-b223-425b-9c69-42600e470674",
+      "name": "Олена",
+      "email": "user1795991957193819629@uzhnu.edu.ua",
+      "passwordHash": "40bb8ef7ff86d44d941d13ca83484015:51e1ad7e88bd23d18bdbc383142f1edac0be86a1cdb0f96cb54baad3fef715366c7dee5150e44f433594be14cfa969cfa74513a1c3d97d7100fe9d827781fc3a"
+    },
+    {
+      "id": "f8ae807d-e9e3-4401-9b81-46d6e874d484",
+      "name": "Олена",
+      "email": "user1795991957557719838@uzhnu.edu.ua",
+      "passwordHash": "a24125a11f1296fb2e11cf01636f7a83:d258d0f1ab4109c4b842542722c216052b6f6774e08a5a01a3fb446e2c78835f8477e89717c5c8a481676a87077e38d6c5b281367dba5fef0de34e688613f8b3"
+    },
+    {
+      "id": "3529616e-6330-4cc3-a15e-82aa4df303a2",
+      "name": "Олена",
+      "email": "user1795991957947748896@uzhnu.edu.ua",
+      "passwordHash": "eab02457f7d1ace58c6052fbb5ed5bd6:8c87c84dbb3d06675d111d866a9bd9b9ad319492ac3a57b4f68dfa3c28d650b91970ebda3087aa795b47774656f4159697ab42e40c781c98562df9e14ea47c08"
+    },
+    {
+      "id": "238ce34e-f8ee-4704-b92a-39b09553c0b3",
+      "name": "Олена",
+      "email": "user179599195833275922@uzhnu.edu.ua",
+      "passwordHash": "44bf05e156589604bff4b1aeeaa451fe:d5f75f56030e2dde3361b57cae73012da7dffcb2e59622f16772e880cd80570667ac20687b2f57291be397e005b2537c73b97f82538d9f3d9d2578408644e7fd"
+    },
+    {
+      "id": "36004edc-89af-40a7-ab35-65daf53149f9",
+      "name": "Іван",
+      "email": "user179599196041789870@uzhnu.edu.ua",
+      "passwordHash": "a403a33207c3ddbab7da14647fa6f6ba:5c042a4831cd0d95ecf80c181e50c16ae71edd29c02aea86cf7acc287537702338d15b3c87eeb5d1b1f0ae74ae345c48920695ec654b778a636d322061898748"
+    },
+    {
+      "id": "db23bb44-fac2-4d18-bd21-170c4268005b",
+      "name": "Іван",
+      "email": "user1795991962109792767@uzhnu.edu.ua",
+      "passwordHash": "7661501161af7b922fb2f2a141a71177:7a6dc6162c8242575ee4e62524d0d1e2488b0e9dc87f11c44518f36fbcdf2a10166f52ab992995e9cd799eae81d37300805209ffd957dc7d1dae2c7a6596db83"
+    },
+    {
+      "id": "2f7ea0aa-2edf-4f76-a9ad-721dc43e543e",
+      "name": "Іван",
+      "email": "user1795991964590639886@uzhnu.edu.ua",
+      "passwordHash": "72c96de1b0212b3b5a9eeb53d768f7ae:269077d026c9ab159f682678b6ef8d3996921b9902c1bcf29d47916f8a10fba3eef39b9fa8d89f43b85fb60c1a345c7b74f225f08cd657fab83e14ebae1a00a6"
+    },
+    {
+      "id": "090b5272-dfd7-42c3-9cf1-dcdc371e8376",
+      "name": "Іван",
+      "email": "user1795991965041168135@uzhnu.edu.ua",
+      "passwordHash": "f299434152626a9cc57b550c664bc612:8abfd55614f8a6791df55e0d9205fec81bde8fc147e9eb0d28dbbe1d1412c05f76fd16fc9c97ee00b652013063b677b0b92eb6bdc06555b6474a3786c9c04318"
+    },
+    {
+      "id": "aaf1d7e9-da64-4b65-b8f4-25f0957dc4bd",
+      "name": "Іван",
+      "email": "user1795991966528492338@uzhnu.edu.ua",
+      "passwordHash": "a05d99f49a7a67eca6924ce51f8629d2:73b873965b7323fa8addd196e399cb2e1914889f194099bb607bed488a06387800923cc4f148f4350d67284694a158d69b241645d6e07c001028868abbdf4d70"
+    },
+    {
+      "id": "1a1d23d7-f00e-4db7-aef0-45f2f35aea61",
+      "name": "Іван",
+      "email": "user1795991967825745773@uzhnu.edu.ua",
+      "passwordHash": "2dffca27f5101ab14f64178e9c5d05df:3667789b26655bb09a8b3cced199916ae9b85936ef8453e48c55ec3243cf3df74995c6e3226a9315da5fb031a961750ab463d12fbd6d403a87a40fb85ea4a899"
+    },
+    {
+      "id": "d52400ff-5706-467d-b91c-9c4c63f8d3ce",
+      "name": "Іван",
+      "email": "user1795991969777406657@uzhnu.edu.ua",
+      "passwordHash": "624ca927c57d6b47a6528bda58ff8bb8:e75a554faa5189aed24245e3469122cbcf635b9dd4811cd4e81bdd41e1f9429952379af91380a1595c0efe19f956850a93327b1bda2b32d6503025b10851ca75"
+    }
+  ],
+  "labs": [
+    {
+      "id": "f88ba7c8-0a6a-4434-a22f-553a6a68b2bc",
+      "userId": "3ad53309-035f-4ddf-bb0b-4ca2937f4f8c",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 1,
+      "deadline": "2026-12-09",
+      "status": "work"
+    },
+    {
+      "id": "c3701a18-80da-4b2d-aec6-e85182fc2cd6",
+      "userId": "3ad53309-035f-4ddf-bb0b-4ca2937f4f8c",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-11-27",
+      "status": "defended"
+    },
+    {
+      "id": "fad74a77-86cd-4c65-81c8-3580a2c4cb19",
+      "userId": "3ad53309-035f-4ddf-bb0b-4ca2937f4f8c",
+      "note": "",
+      "subject": "Бази даних",
+      "title": "Таблиці",
+      "number": 1,
+      "deadline": "2026-11-30",
+      "status": "todo"
+    },
+    {
+      "id": "c0643c79-f611-4cda-8f47-28433c3ec4c1",
+      "userId": "0d3172ce-cb38-45f5-8a9b-6c51b80ea61f",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 1,
+      "deadline": "2026-12-09",
+      "status": "work"
+    },
+    {
+      "id": "e27f4cb9-be58-4cf7-96b7-6eed39383d75",
+      "userId": "0d3172ce-cb38-45f5-8a9b-6c51b80ea61f",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-11-27",
+      "status": "defended"
+    },
+    {
+      "id": "bfed3279-4d9b-435b-a220-f1fc47d89dc1",
+      "userId": "0d3172ce-cb38-45f5-8a9b-6c51b80ea61f",
+      "note": "",
+      "subject": "Бази даних",
+      "title": "Таблиці",
+      "number": 1,
+      "deadline": "2026-11-30",
+      "status": "todo"
+    },
+    {
+      "id": "a47290d7-77da-4fe3-ba46-010d6a57430f",
+      "userId": "732325d5-887f-4a87-b290-26b686de5936",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 1,
+      "deadline": "2026-12-09",
+      "status": "work"
+    },
+    {
+      "id": "b0b04f90-5548-481e-8b80-f8d714c57465",
+      "userId": "732325d5-887f-4a87-b290-26b686de5936",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-11-27",
+      "status": "defended"
+    },
+    {
+      "id": "5e186cb5-7ea5-462e-b7fc-222e469ae9cb",
+      "userId": "732325d5-887f-4a87-b290-26b686de5936",
+      "note": "",
+      "subject": "Бази даних",
+      "title": "Таблиці",
+      "number": 1,
+      "deadline": "2026-11-30",
+      "status": "todo"
+    },
+    {
+      "id": "ba68d2d5-aa0d-48ed-9c06-cdc3bab957c5",
+      "userId": "b3c25f51-e434-449b-bf7f-6879f77cdc58",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 1,
+      "deadline": "2026-12-09",
+      "status": "work"
+    },
+    {
+      "id": "e2539798-c33a-407f-8e0a-18cf8583b215",
+      "userId": "b3c25f51-e434-449b-bf7f-6879f77cdc58",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-11-27",
+      "status": "defended"
+    },
+    {
+      "id": "b8e61fd5-5c29-4444-9fbf-396366ffaecd",
+      "userId": "b3c25f51-e434-449b-bf7f-6879f77cdc58",
+      "note": "",
+      "subject": "Бази даних",
+      "title": "Таблиці",
+      "number": 1,
+      "deadline": "2026-11-30",
+      "status": "todo"
+    },
+    {
+      "id": "24b235b4-aa32-44e7-bcd5-84b4d1a3a343",
+      "userId": "c7b11abc-feee-4406-b2c6-3e71dfdd6dd7",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 1,
+      "deadline": "2026-12-09",
+      "status": "work"
+    },
+    {
+      "id": "50a797a7-0f07-4860-ab4a-3af7970aa9cc",
+      "userId": "c7b11abc-feee-4406-b2c6-3e71dfdd6dd7",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-11-27",
+      "status": "defended"
+    },
+    {
+      "id": "84f1427d-1b0b-4742-a321-d8ce8465edf8",
+      "userId": "c7b11abc-feee-4406-b2c6-3e71dfdd6dd7",
+      "note": "",
+      "subject": "Бази даних",
+      "title": "Таблиці",
+      "number": 1,
+      "deadline": "2026-11-30",
+      "status": "todo"
+    },
+    {
+      "id": "dc5a4cb1-78d1-4dc0-9f50-8362a5cac96a",
+      "userId": "25eca2cb-3b12-4031-89ce-480c938d3961",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 1,
+      "deadline": "2026-12-09",
+      "status": "work"
+    },
+    {
+      "id": "bca21c57-f707-454a-9100-fe5a6baf7936",
+      "userId": "25eca2cb-3b12-4031-89ce-480c938d3961",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-11-27",
+      "status": "defended"
+    },
+    {
+      "id": "b8fcfacd-3c3e-4146-a63c-add48f8b5cab",
+      "userId": "25eca2cb-3b12-4031-89ce-480c938d3961",
+      "note": "",
+      "subject": "Бази даних",
+      "title": "Таблиці",
+      "number": 1,
+      "deadline": "2026-11-30",
+      "status": "todo"
+    },
+    {
+      "id": "7d686eab-643c-4077-add6-eb11559c6947",
+      "userId": "28d26288-0fb8-4f1d-9f30-cf6791a5c727",
+      "note": "",
+      "subject": "Веб",
+      "title": "Секретна робота",
+      "number": 1,
+      "deadline": "2026-12-03",
+      "status": "todo"
+    },
+    {
+      "id": "c606f353-970d-4012-8265-102d846c087c",
+      "userId": "fd05e707-cd61-4ff0-9ab5-183699c2f5ef",
+      "note": "",
+      "subject": "Веб",
+      "title": "Приватна",
+      "number": 1,
+      "deadline": "2026-12-10",
+      "status": "todo"
+    },
+    {
+      "id": "13911875-1994-4510-b35b-28374ba1411b",
+      "userId": "f0e94576-05a3-4e61-a7e6-59d93f3bad80",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мобільна",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "8f1b0bb8-f180-4629-9beb-e0ad4a942c15",
+      "userId": "f37374c1-1cb5-4967-8092-5b5f8a485712",
+      "note": "",
+      "subject": "Веб-технології",
+      "title": "Ідея та мокапи",
+      "number": 1,
+      "deadline": "2026-12-07",
+      "status": "todo"
+    },
+    {
+      "id": "740fd5aa-6f58-4387-a7fb-d39ee7d84cac",
+      "userId": "51c60076-b55e-4bf7-8bd8-4e8aa640a0c3",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-12-07",
+      "status": "todo"
+    },
+    {
+      "id": "106fc489-e227-41ba-83cd-42cf35d1ad4c",
+      "userId": "dc23783a-4e46-47ed-aefb-a7c84ffcc8a7",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-12-07",
+      "status": "defended"
+    },
+    {
+      "id": "89809ca4-fad5-4c3a-ba60-76f1e195792a",
+      "userId": "31c28e42-ac24-4d57-b998-ec845dc98466",
+      "note": "",
+      "subject": "Алгоритми",
+      "title": "Швидке сортування",
+      "number": 1,
+      "deadline": "2026-12-07",
+      "status": "todo"
+    },
+    {
+      "id": "07c7350f-e39f-4b04-bd6c-bad67bef820a",
+      "userId": "389b8837-28cd-4171-bb5d-69a72da856ff",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "c509abec-48fc-4e6e-bdbf-739b3581c330",
+      "userId": "ea77c0fa-72a1-4a5e-94a9-e9351ab614ce",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "7d335ccf-6988-4be1-b4e3-7dee1fec1730",
+      "userId": "b595f37f-64f5-4442-be99-8afe7e05fa2c",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "ed949088-1cb3-49aa-94dc-0df82787bdb5",
+      "userId": "6eaed697-245a-4986-8eff-e2c673082f06",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "8d4037c4-abc1-4927-8d37-9c649a9c9de5",
+      "userId": "e2ea91b3-b223-425b-9c69-42600e470674",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "65cc42fc-1a56-4f26-9fb2-3420741e9320",
+      "userId": "f8ae807d-e9e3-4401-9b81-46d6e874d484",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "fe254e01-2370-435b-8d24-1a65d6c32278",
+      "userId": "3529616e-6330-4cc3-a15e-82aa4df303a2",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "71041b64-20d5-4c20-8355-1e609ae8accf",
+      "userId": "238ce34e-f8ee-4704-b92a-39b09553c0b3",
+      "note": "",
+      "subject": "Веб",
+      "title": "Роутінг",
+      "number": 1,
+      "deadline": "2026-12-04",
+      "status": "todo"
+    },
+    {
+      "id": "43e16cb5-578b-4611-80ae-6a7f28601ca3",
+      "userId": "db23bb44-fac2-4d18-bd21-170c4268005b",
+      "note": "",
+      "subject": "Веб",
+      "title": "Мокапи",
+      "number": 2,
+      "deadline": "2026-12-06",
+      "status": "todo"
+    },
+    {
+      "id": "541972a7-0d9b-403e-b776-0fdda17f7078",
+      "userId": "2f7ea0aa-2edf-4f76-a9ad-721dc43e543e",
+      "note": "",
+      "subject": "Веб",
+      "title": "Сортування",
+      "number": 1,
+      "deadline": "2026-12-10",
+      "status": "done"
+    }
+  ]
+}
