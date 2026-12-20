@@ -1,0 +1,14 @@
+# Blueprint для Render: один веб-сервіс віддає і API, і зібраний фронтенд.
+services:
+  - type: web
+    name: labtrack
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev --ignore-scripts && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
